@@ -1,0 +1,29 @@
+backend/.env
+backend/.venv/
+backend/data/
+backend/token.json
+backend/credentials.json
+**/__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/.env*
+!frontend/.env.example
+.DS_Store
+
+# Private credentials
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+client_secret*.json
+
+# Local dependencies and data
+.venv/
+node_modules/
+__pycache__/
+backend/data/
+*.sqlite
+*.sqlite3
+*.db
+

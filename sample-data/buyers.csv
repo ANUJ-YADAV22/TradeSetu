@@ -1,0 +1,4 @@
+company,contact,email,phone,website,country,region,city,product,category,description
+Pebble Lantern Studio,Purchasing team,info@pebblelantern.example,,https://pebblelantern.example,United States,Texas,Houston,Singing bowls,Retailer,Fictional business selling singing bowls and decor
+Amber Wave Supply,Wholesale team,sales@amberwave.example,,https://amberwave.example,United States,California,San Diego,Singing bowls,Wholesaler,Fictional distributor of wellness instruments
+Broken Contact Demo,,not-an-email,,,United States,Texas,Austin,Singing bowls,Other,Fictional invalid contact to test validation
